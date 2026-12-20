@@ -26,10 +26,15 @@
   };
 
   function getCurrentPageFilename() {
-    const path = window.location.pathname;
-    const parts = path.split("/").filter(Boolean);
-    return parts[parts.length - 1] || "index.html";
+  const path = window.location.pathname;
+
+  if (path.endsWith("/")) {
+    return "index.html";
   }
+
+  const parts = path.split("/").filter(Boolean);
+  return parts[parts.length - 1] || "index.html";
+}
 
   function isEnglishPage() {
     return window.location.pathname.includes("/en/");
