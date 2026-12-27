@@ -833,11 +833,6 @@ section {
   margin-bottom: 40px;
 }
 
-.about-intro-content h2 {
-  margin-top: 8px;
-  margin-bottom: 20px;
-}
-
 .about-intro-content p {
   max-width: 600px;
   margin-bottom: 28px;
@@ -901,6 +896,50 @@ section {
 .about-page li a {
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+/* Wat ik doe + Mijn skills (basisopmaak staat in sectie 9) */
+
+.about-page .skills-section {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 72px;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.about-page .skills-what-i-do,
+.about-page .skills-progress-section {
+  gap: 32px;
+}
+
+.about-page .skills-what-i-do > p {
+  margin: 0;
+}
+
+/* Wat ik doe: vier kaarten over de volle breedte */
+
+.about-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-card {
+  padding: 28px 32px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.about-card h4 {
+  margin: 0 0 12px;
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.about-card p {
+  margin: 0;
 }
 
 /* Afwisselende inhoudsblokken */
@@ -3757,7 +3796,7 @@ section {
   transform: translateX(-50%);
 }
 
-    /* Over mij-pagina */
+/* Over mij-pagina */
 
   .about-page {
     padding-top: 80px;
@@ -3769,6 +3808,10 @@ section {
 
   .about-intro-actions {
     margin-bottom: 36px;
+  }
+
+  .about-card {
+    padding: 24px;
   }
 
   .about-story-section,
@@ -5365,6 +5408,26 @@ p,
   margin: 0 auto;
 }
 
+/* Wat ik doe + Mijn skills */
+.about-page .skills-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.about-cards-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.about-card {
+  padding: 20px;
+}
+
+.about-card h4 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
 /* Alle inhoudsverhalen onder elkaar op mobiel */
 .about-page .about-story-section,
 .about-page .about-story-section-reverse {
@@ -5376,12 +5439,12 @@ p,
 }
 
 /* Hoe ik werk: de werk-tekening (pijl) en de lege container verdwijnen op mobiel */
-.about-page > .about-story-section:nth-of-type(2) > .story-visual {
+.about-page > .about-story-section-method > .story-visual {
   display: none !important;
 }
 
 /* De tekst van Hoe ik werk vult de plaats van de verdwenen pijl */
-.about-page > .about-story-section:nth-of-type(2) > .story-content {
+.about-page > .about-story-section-method > .story-content {
   width: 100%;
   max-width: none;
   margin: 0;
