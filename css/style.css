@@ -5451,12 +5451,14 @@ p,
   margin-top: 24px;
 }
 
-/* Stagesectie: tekst boven, tekening onder */
-.about-page .about-story-section-reverse .story-content {
+/* Stage- en hobbysectie: tekst boven, tekening onder */
+.about-page .about-internship-section .story-content,
+.about-page .about-hobbies-section .story-content {
   order: 1;
 }
 
-.about-page .about-story-section-reverse .story-visual {
+.about-page .about-internship-section .story-visual,
+.about-page .about-hobbies-section .story-visual {
   order: 2;
   min-height: 0;
 }
@@ -5465,14 +5467,7 @@ p,
   margin-bottom: 32px;
 }
 
-/* Hobbysectie: tekst boven, hobbytekening eronder */
-.about-page .about-hobbies-section .story-content {
-  order: 1;
-}
-
 .about-page .about-hobbies-section .story-visual {
-  order: 2;
-  min-height: 0;
   margin-top: 4px;
 }
 
