@@ -830,7 +830,12 @@ section {
 }
 
 .about-intro-content h1 {
-  margin-bottom: 48px;
+  margin-bottom: 40px;
+}
+
+.about-intro-content h2 {
+  margin-top: 8px;
+  margin-bottom: 20px;
 }
 
 .about-intro-content p {
@@ -838,11 +843,64 @@ section {
   margin-bottom: 28px;
 }
 
+.about-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-bottom: 44px;
+}
+
+.about-intro-actions .button {
+  width: auto;
+  min-width: 190px;
+}
+
 .about-cartoon {
   width: min(100%, 360px);
   margin-top: 4px;
   margin-left: auto;
   object-fit: contain;
+}
+
+/* Lijsten en links in de tekst */
+
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+}
+
+.about-list li {
+  margin-bottom: 14px;
+}
+
+.about-list li p {
+  position: relative;
+  max-width: none;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.about-list li p::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.about-list strong {
+  font-weight: inherit;
+}
+
+.about-page p a,
+.about-page li a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* Afwisselende inhoudsblokken */
@@ -899,7 +957,21 @@ section {
   max-width: 400px;
 }
 
-/* Onderste acties / contact */
+/* Onderste acties / contact (met Bekijk mijn werk) */
+
+.about-actions-content {
+  position: relative;
+  z-index: 1;
+}
+
+.about-actions-content h2 {
+  margin-bottom: 28px;
+}
+
+.about-work-list {
+  max-width: 700px;
+  margin-bottom: 56px;
+}
 
 .about-actions-section {
   position: relative;
@@ -937,7 +1009,7 @@ section {
   width: min(40%, 340px);
   object-fit: contain;
   pointer-events: none;
-} 
+}
 
 /* ========================================
    OVER MIJ — SCROLL ANIMATIES
@@ -3695,6 +3767,10 @@ section {
     gap: 48px;
   }
 
+  .about-intro-actions {
+    margin-bottom: 36px;
+  }
+
   .about-story-section,
   .about-story-section-reverse {
     gap: 64px;
@@ -5272,6 +5348,17 @@ p,
   order: 1;
 }
 
+.about-intro-actions {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.about-intro-actions .button {
+  width: 100%;
+}
+
 .about-cartoon {
   order: 2;
   width: min(78%, 300px);
@@ -5288,14 +5375,17 @@ p,
   padding: 0;
 }
 
-/* De eerste werk-tekening én de lege container verdwijnen alleen op mobiel */
-.about-page .about-story-section:first-of-type .story-visual {
+/* Hoe ik werk: de werk-tekening (pijl) en de lege container verdwijnen op mobiel */
+.about-page > .about-story-section:nth-of-type(2) > .story-visual {
   display: none !important;
 }
 
-.about-page .about-story-section:first-of-type .story-content {
+/* De tekst van Hoe ik werk vult de plaats van de verdwenen pijl */
+.about-page > .about-story-section:nth-of-type(2) > .story-content {
   width: 100%;
   max-width: none;
+  margin: 0;
+  margin-top: 24px;
 }
 
 /* Stagesectie: tekst boven, tekening onder */
@@ -5306,6 +5396,10 @@ p,
 .about-page .about-story-section-reverse .story-visual {
   order: 2;
   min-height: 0;
+}
+
+.story-line-drawing-internship {
+  margin-bottom: 32px;
 }
 
 /* Hobbysectie: tekst boven, hobbytekening eronder */
@@ -5336,7 +5430,15 @@ p,
   margin-bottom: 20px;
 }
 
-/* Knoppen en onderste pijl */
+/* Bekijk mijn werk, knoppen en onderste pijl */
+.about-actions-content h2 {
+  margin-bottom: 24px;
+}
+
+.about-work-list {
+  margin-bottom: 36px;
+}
+
 .about-actions-section {
   position: relative;
   min-height: 0;
@@ -5354,23 +5456,6 @@ p,
   right: 0;
   bottom: 40px;
   width: min(62%, 250px);
-}
-
-.story-line-drawing-internship {
-  margin-bottom: 32px;
-}
-
-/* Mobiel: verwijder de volledige eerste visual met werk-pijl */
-.about-page > .about-story-section:nth-of-type(2) > .story-visual {
-  display: none !important;
-}
-
-/* De tekst van Hoe ik werk vult de plaats van de verdwenen pijl */
-.about-page > .about-story-section:nth-of-type(2) > .story-content {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  margin-top: 24px;
 }
 
 /* Over mij — scroll animaties mobiel */
